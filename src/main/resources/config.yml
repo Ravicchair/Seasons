@@ -1,0 +1,40 @@
+calendar:
+  world-name: "world"
+  days-per-month: 10
+  months-per-season: 3
+  # Total: 30 days per season, 120 days per year
+
+temperature:
+  normal-personal-temp: 37.0
+  freeze-threshold: 35.0
+  heat-threshold: 40.0
+  campfire-radius: 6
+  campfire-bonus-celsius: 12.0
+  water-cooling-celsius: 6.0
+  # Seasonal offset added to realistic biome base temps
+  season-offsets:
+    SPRING: 0.0
+    SUMMER: 10.0
+    AUTUMN: -2.0
+    WINTER: -15.0
+  # Annual average baseline temperature (°C) by biome group
+  biome-baselines:
+    DESERT: 33.0
+    BADLANDS: 32.0
+    JUNGLE: 27.0
+    SAVANNA: 26.0
+    PLAINS: 15.0
+    FOREST: 14.0
+    TAIGA: 5.0
+    MOUNTAINS: 4.0
+    SNOWY: -15.0
+    ICE_SPIKES: -24.0
+    OCEAN: 13.0
+
+disasters:
+  allow-build-damage: true
+  acid-rain-april-chance: 0.35
+  heatwave-fire-chance: 0.002
+  heatwave-evaporate-chance: 0.005
+  autumn-fog-chance: 0.30
+  winter-snow-pile-chance: 0.08

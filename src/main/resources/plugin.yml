@@ -1,0 +1,17 @@
+name: SeasonsPlugin
+version: 1.0.0
+main: com.seasons.SeasonsPlugin
+api-version: '26.3'
+description: Realistic seasons, dual temperature system, and catastrophic events.
+commands:
+  season:
+    description: View or manage the current season, date, and weather events.
+    usage: /season [set|event|reload]
+    permission: seasons.use
+permissions:
+  seasons.use:
+    description: Allows checking the current season and temperature.
+    default: true
+  seasons.admin:
+    description: Allows changing seasons, triggering events, and reloading config.
+    default: op
